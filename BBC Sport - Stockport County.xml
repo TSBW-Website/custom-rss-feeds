@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 21:52:17 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'It changed my life'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pl2d8p</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pl2ddh.jpg" alt="McNulty: 'It changed my life'" /&gt;&lt;/p&gt;&lt;p&gt;Jimmy McNulty on being named Manager of the Season at the North West Football Awards.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pl2d8p</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pl2ddh.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 23:35:20 +0000</lastBuildDate>
     <item>
       <title>Hinchliffe: ‘I’ve had an amazing career’</title>
       <link>https://www.bbc.co.uk/sounds/play/p0pl34dj</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pqfbfc</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqfbhc.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'I have the upmost pride in the guys'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pqy7bf</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqy7g9.jpg" alt="McNulty: 'I have the upmost pride in the guys'" /&gt;&lt;/p&gt;&lt;p&gt;Hear from a delighted Jimmy McNulty after a hard-fought 2-0 win at Mansfield.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pqy7bf</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqy7g9.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
