@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 12:09:06 +0000</lastBuildDate>
-    <item>
-      <title>Hinchliffe: ‘I’ve had an amazing career’</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pl34dj</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pl34fr.jpg" alt="Hinchliffe: ‘I’ve had an amazing career’" /&gt;&lt;/p&gt;&lt;p&gt;Ex-Stockport goalkeeper Ben Hinchliffe on being named PFA League One Community Champion.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pl34dj</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pl34fr.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 16:22:07 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'I had a high belief'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0plygsl</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pqy7bf</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqy7g9.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'We're excited about what could be'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pr901s</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pr9050.jpg" alt="McNulty: 'We're excited about what could be'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport County boss Jimmy McNulty speaks ahead of the FA Cup trip to Reading.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pr901s</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pr9050.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
