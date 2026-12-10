@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 15:33:54 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'He was the guy who led it'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pmvd7h</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pmvdbz.jpg" alt="McNulty: 'He was the guy who led it'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport boss Jimmy McNulty on Ollie Whatmuff staying with County for the Reading game.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pmvd7h</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pmvdbz.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 17:21:34 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'The performance was pleasing'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0pn28y6</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0prq0ld</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0prq0m9.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'It's a cool club, it's a cool town'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0psjxr0</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0psjxtb.jpg" alt="McNulty: 'It's a cool club, it's a cool town'" /&gt;&lt;/p&gt;&lt;p&gt;Jimmy McNulty on the FVS trials, facing Stevenage and Usain Bolt's visit to Edgeley Park.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0psjxr0</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0psjxtb.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
