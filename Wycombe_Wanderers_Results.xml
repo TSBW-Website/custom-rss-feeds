@@ -6,6 +6,12 @@
     <description>Latest FA WNL Division 1 South West results for Wycombe Wanderers</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 14:57:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:57:17 +0000</lastBuildDate>
+    <item>
+      <title>Torquay United 2 - 1 Wycombe Wanderers</title>
+      <link>https://wnl.thefa.com/overview/division-1-south-west</link>
+      <description>FA WNL Division 1 South West Result: Torquay United 2 - 1 Wycombe Wanderers</description>
+      <guid isPermaLink="false">https://wnl.thefa.com/overview/division-1-south-west#result-b8a18748ae</guid>
+    </item>
   </channel>
 </rss>
