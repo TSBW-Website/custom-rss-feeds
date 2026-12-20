@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 03:26:47 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'Ennis brings X Factor'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pq3l3w</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pq3ldb.jpg" alt="McNulty: 'Ennis brings X Factor'" /&gt;&lt;/p&gt;&lt;p&gt;County boss Jimmy McNulty chats Ethan Ennis, Ollie Norwood and dealing with scrutiny.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pq3l3w</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pq3ldb.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 09:53:28 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'I thought we were OK'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0pqfbfc</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pv67yp</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pv67yw.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wood: 'It's just about taking it game by game'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pv6cs0</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pv6csj.jpg" alt="Wood: 'It's just about taking it game by game'" /&gt;&lt;/p&gt;&lt;p&gt;Midfilder Harry Wood reacts to a 2-0 win against MK Dons.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pv6cs0</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pv6csj.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
