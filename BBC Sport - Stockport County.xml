@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 10:58:25 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'I thought we were OK'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pqfbfc</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqfbhc.jpg" alt="McNulty: 'I thought we were OK'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport boss Jimmy McNulty assesses his side's performance in 2-1 loss to Leyton Orient.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pqfbfc</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqfbhc.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 18:41:10 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'I have the upmost pride in the guys'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0pqy7bf</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pv6cs0</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pv6csj.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'I can't wait'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pvnwym</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvnwzl.jpg" alt="McNulty: 'I can't wait'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport boss Jimmy McNulty 'can't wait' to experience Valley Parade on Boxing Day.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pvnwym</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvnwzl.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
