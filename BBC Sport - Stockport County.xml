@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 12:20:51 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'I have the upmost pride in the guys'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0pqy7bf</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqy7g9.jpg" alt="McNulty: 'I have the upmost pride in the guys'" /&gt;&lt;/p&gt;&lt;p&gt;Hear from a delighted Jimmy McNulty after a hard-fought 2-0 win at Mansfield.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pqy7bf</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqy7g9.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 18:37:27 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'We're excited about what could be'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0pr901s</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pvnwym</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvnwzl.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'We were electric in the first half'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pw7dmv</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pw7dv7.jpg" alt="McNulty: 'We were electric in the first half'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport boss Jimmy McNulty gives his thoughts after his side beat Bradford 2-0&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pw7dmv</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pw7dv7.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
