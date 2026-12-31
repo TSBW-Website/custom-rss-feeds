@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 08:54:45 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'We showed a lot of fight'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0prq0ld</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0prq0m9.jpg" alt="McNulty: 'We showed a lot of fight'" /&gt;&lt;/p&gt;&lt;p&gt;Stockport boss Jimmy McNulty gave his thoughts after a 2-1 FA Cup loss to Reading.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0prq0ld</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0prq0m9.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 17:41:32 +0000</lastBuildDate>
     <item>
       <title>McNulty: 'It's a cool club, it's a cool town'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0psjxr0</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pwl536</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwl54f.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>O'Connell: 'It's my home'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pwnflt</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwnfnr.jpg" alt="O'Connell: 'It's my home'" /&gt;&lt;/p&gt;&lt;p&gt;Eoghan O'Connell on life at Stockport, relationship with Jimmy McNulty and season so far.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pwnflt</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwnfnr.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
