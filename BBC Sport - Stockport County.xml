@@ -6,15 +6,7 @@
     <description>Latest episodes from BBC Sport - Stockport County</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:08:13 +0000</lastBuildDate>
-    <item>
-      <title>McNulty: 'It's a cool club, it's a cool town'</title>
-      <link>https://www.bbc.co.uk/sounds/play/p0psjxr0</link>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0psjxtb.jpg" alt="McNulty: 'It's a cool club, it's a cool town'" /&gt;&lt;/p&gt;&lt;p&gt;Jimmy McNulty on the FVS trials, facing Stevenage and Usain Bolt's visit to Edgeley Park.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0psjxr0</guid>
-      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0psjxtb.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 14:26:33 +0000</lastBuildDate>
     <item>
       <title>Fiorini: 'I've enjoyed it a lot more'</title>
       <link>https://www.bbc.co.uk/sounds/play/p0psk4pm</link>
@@ -86,6 +78,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pwnflt</guid>
       <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwnfnr.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McNulty: 'The players have been phenomenal'</title>
+      <link>https://www.bbc.co.uk/sounds/play/p0pwp4rb</link>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwp4tl.jpg" alt="McNulty: 'The players have been phenomenal'" /&gt;&lt;/p&gt;&lt;p&gt;Jimmy McNulty on festive results, table-topping form and preparing to host Burton.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pwp4rb</guid>
+      <enclosure url="https://ichef.bbci.co.uk/images/ic/1280x720/p0pwp4tl.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
